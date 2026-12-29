@@ -1,0 +1,19 @@
+{
+  "name": "com.boreal104.toolkit",
+  "version": "1.0.0",
+  "displayName": "Boreal Toolkit",
+  "description": "Reusable gameplay scripts: camera, movement, combat, spawning, progression, UI, audio and world tools for 2D and 3D games.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.physics2d": "1.0.0"
+  },
+  "author": {
+    "name": "Boreal104",
+    "url": "https://github.com/Boreal104"
+  }
+}
