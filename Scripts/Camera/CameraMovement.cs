@@ -38,7 +38,11 @@ public class CameraMovement : MonoBehaviour
     {
         if (PlayerRigidbody == null || CameraTransform == null) return;
 
+#if UNITY_6000_0_OR_NEWER
         float Speed = PlayerRigidbody.linearVelocity.magnitude;
+#else
+        float Speed = PlayerRigidbody.velocity.magnitude;
+#endif
 
         // Update target position even when player stops
         TargetPosition = PlayerTransform.position + PositionOffset;
